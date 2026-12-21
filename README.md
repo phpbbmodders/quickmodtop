@@ -11,9 +11,17 @@ Adds the Quick-mod tools dropdown to the top of the topic page, next to Topic to
 - No settings, permissions or database changes.
 - Works with prosilver and styles that inherit from it.
 
+## Screenshots
+
+<a href="docs/images/screenshots/quickmodtop-open.png"><img src="docs/images/screenshots/quickmodtop-open.png" alt="The Quick-mod tools dropdown open under the gavel button at the top of a topic" width="640" height="212"></a>
+
+<a href="docs/images/screenshots/quickmodtop-phone.png"><img src="docs/images/screenshots/quickmodtop-phone.png" alt="The open Quick-mod tools dropdown on a phone-sized screen" width="380" height="381"></a>
+
+More, with captions: [all screenshots](docs/images/screenshots/README.md).
+
 ## Requirements
 
-- phpBB 3.3.19 or later (also works on phpBB 4.0)
+- phpBB 3.3.19 or later (also tested on the phpBB 4.0 development version, 4.0.0-a3-dev)
 - PHP 7.4 or later
 
 ## Installation

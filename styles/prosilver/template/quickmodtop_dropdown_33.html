@@ -1,15 +1,15 @@
-<div class="quickmod quickmod-top dropdown-container dropdown-container-left dropdown-{S_CONTENT_FLOW_END} dropdown-button-control" id="quickmod-top">
-	<span title="{L_QUICK_MOD}" class="button button-secondary dropdown-trigger dropdown-select">
-		<i class="icon fa-gavel fa-fw" aria-hidden="true"></i><span class="sr-only">{L_QUICK_MOD}</span>
+<div class="quickmod quickmod-top dropdown-container dropdown-container-left dropdown-{{ S_CONTENT_FLOW_END }} dropdown-button-control" id="quickmod-top">
+	<span title="{{ lang('QUICK_MOD') }}" class="button button-secondary dropdown-trigger dropdown-select">
+		<i class="icon fa-gavel fa-fw" aria-hidden="true"></i><span class="sr-only">{{ lang('QUICK_MOD') }}</span>
 		<span class="caret"><i class="icon fa-sort-down fa-fw" aria-hidden="true"></i></span>
 	</span>
 	<div class="dropdown">
 		<div class="pointer"><div class="pointer-inner"></div></div>
 		<ul class="dropdown-contents">
-		<!-- BEGIN quickmod -->
-			<!-- DEFINE $QUICKMOD_AJAX = (quickmod.VALUE in ['lock', 'unlock', 'delete_topic', 'restore_topic', 'make_normal', 'make_sticky', 'make_announce', 'make_global']) -->
-			<li><a href="{quickmod.LINK}"<!-- IF $QUICKMOD_AJAX --> data-ajax="true" data-refresh="true"<!-- ENDIF -->>{quickmod.TITLE}</a></li>
-		<!-- END quickmod -->
+		{% for action in quickmod %}
+			{% set quickmod_ajax = action.VALUE in ['lock', 'unlock', 'delete_topic', 'restore_topic', 'make_normal', 'make_sticky', 'make_announce', 'make_global'] %}
+			<li><a href="{{ action.LINK }}"{% if quickmod_ajax %} data-ajax="true" data-refresh="true"{% endif %}>{{ action.TITLE }}</a></li>
+		{% endfor %}
 		</ul>
 	</div>
 </div>

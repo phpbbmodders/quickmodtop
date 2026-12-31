@@ -1,7 +1,7 @@
 {# Quick-mod tools dropdown for the top action bar, next to Topic tools.
    PHPBB_MAJOR is only set by phpBB 4.0+, whose prosilver uses Icon(); that
    function doesn't exist on 3.3, so each branch gets its own partial. #}
-{% if loops.quickmod|length %}
+{% if quickmod|length %}
 	{% if PHPBB_MAJOR %}
 		{% include '@phpbbmodders_quickmodtop/quickmodtop_dropdown_40.html' %}
 	{% else %}
